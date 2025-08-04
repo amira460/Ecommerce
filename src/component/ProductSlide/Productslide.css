@@ -1,0 +1,133 @@
+
+ .Productslide-content {
+   position: relative;
+    margin-bottom: 30px;
+  
+    margin-top: 30px;
+ 
+}
+.Productslide-content::after{
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    width: 150px;
+    height: 2px;
+    background: burlywood;
+  
+}
+.Productslide-content h2{
+    font-size: 30px;
+    color: burlywood;
+      text-transform: capitalize;
+}
+.Productslide-content p{
+    color: rgb(161, 154, 154);
+    font-style: italic;
+    font-size: 15px;
+}
+
+.product{
+   width: 250px;
+    padding: 25px 30px;
+    border: 1px solid rgb(247, 233, 215);
+    background: white;
+    transition: 1s;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    
+}
+.product:hover{
+    border-color: burlywood;
+       box-shadow: 10px 10px 15px  rgb(247, 233, 215); 
+
+}
+.product .product-img{
+    
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.product .product-img img{
+    width: auto;
+    height: 150px;
+}
+.product .product-name{
+    margin: 10px 0;
+   font-style: oblique;
+   overflow: hidden;
+   text-overflow: ellipsis;
+   display: -webkit-box;
+   -webkit-line-clamp: 1;
+   -webkit-box-orient: vertical;
+ 
+}
+.product .product-star{
+    color: gold;
+    margin: 5px 0;
+   
+}
+.product .product-price{
+    margin: 10px 0;
+    color:  rgb(90, 88, 88);
+   
+}
+.product .product-icon{
+    position: absolute;
+    display: flex;
+    gap: 15px;
+    top:50%;
+    transform: translateY(-50%);
+    right: -30px;
+    flex-direction: column;
+    transition: 0.5s;
+   
+}
+.product .product-icon span {
+    background: rgb(247, 246, 246);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    color: burlywood;
+    
+   
+}
+.product:hover .product-icon{
+    right: 8px;
+}
+.product.In-Cart .product-icon .item-in-cart{
+ background: wheat;
+ color: white;
+ pointer-events: none;
+}
+.product.In-Cart {
+     border: 1px solid rgb(144, 102, 48)
+     
+}
+.product .check-cart{
+ position: absolute;
+ top: -25px;
+ left: 50%;
+ padding-bottom: 10px;
+ transform: translateX(-50%);
+ transition: 0.5s;
+ display: flex;
+ align-items: center;
+ gap: 3px;
+
+}
+.product.In-Cart .check-cart{
+   top : 18px
+}
+.product .product-icon span.In-fav{
+   background: wheat;
+ color: white;  
+}

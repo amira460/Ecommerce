@@ -1,0 +1,33 @@
+
+
+.swiper {
+  width: 100%;
+  height: 100%;
+  margin-top: 45px;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  height: 480px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide .swiper-content img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.swiper-pagination-bullet{
+    display: none;
+}
+div.swiper-button-next::after,div.swiper-button-prev::after{
+    color: rgb(177, 106, 13);
+    font-size: 25px;
+}
+
+
+

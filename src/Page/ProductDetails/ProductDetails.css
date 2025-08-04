@@ -1,0 +1,94 @@
+p{
+    
+    font-style: italic;
+    color: rgb(196, 189, 189);
+}
+.product-details{
+    padding: 50px 0;
+}
+.product-details .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.product-details .product-details-item{
+    width: 52%;
+}
+.product-details .product-details-img{
+    width: 45%;
+   
+}
+.product-details .product-details-img .master-img {
+display: flex;
+align-items: center;
+justify-content: center;
+
+padding: 50px 0;
+}
+.product-details .product-details-img .master-img img {
+  height: 500px;
+  width: auto;
+  
+}
+
+
+.product-details .product-details-img .client-img{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+
+
+}
+.product-details .product-details-img .client-img img {
+    width: 24%;
+    
+}
+.product-details span{
+     color: burlywood;
+}
+.product-details-name{
+    color: #c75d2c;
+    margin-bottom: 15px;
+   
+   
+  
+   
+}
+
+
+
+.product-details h4{
+    font-style: italic;
+    margin: 15px 0;
+}
+.btn{
+    display: flex;
+   
+  
+    
+}
+.btn button{
+    padding: 10px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 20px 0 0;
+   background: rgb(247, 246, 246);
+   color: burlywood;
+    cursor: pointer;
+}
+.product-details-item .btn button.In-fav{
+    
+ background: wheat;
+ color: white;  
+}
+.product-details-item .btn button.In-Cart{
+    
+ background: wheat;
+ color: white;  
+ pointer-events: none;
+}

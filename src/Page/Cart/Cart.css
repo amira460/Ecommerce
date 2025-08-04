@@ -1,0 +1,113 @@
+.cart{
+    margin: 50px 0;
+    
+}
+.cart .cart-order{
+    width: 45%;
+    padding: 0 20px;
+    border: 1px solid burlywood;
+    box-shadow: 0 8px 10px burlywood;
+     border-radius: 5px;
+     margin: 0 auto;
+}
+.cart .cart-order h1{
+    text-transform: capitalize;
+    font-style: italic;
+    color: burlywood;
+    padding: 20px 0;
+    margin-top: 12px;
+    
+    display: flex;
+    justify-content: center;
+}
+.cart .cart-items{
+    height: 340px;
+    overflow-y: auto;
+}
+.cart .cart-items .items{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: solid 1px wheat;
+    height: 120px;
+    padding-right: 20px;
+}
+.cart .cart-items .items .image-name{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.cart .cart-items .items .image-namem .img-size{
+       width: 100px;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+}
+.cart .cart-items .items .image-name .img-size img {
+    height: 85px ;
+    width: auto;
+}
+.cart .cart-items .items .image-name .cart-content{
+    margin-bottom: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    
+}
+.cart .cart-items .items .image-name .cart-content h4{
+    margin-bottom: 8px;
+}
+.cart .cart-items .items .delete {
+    
+    background: white;
+    padding: 0;
+    cursor: pointer;
+    color: red;
+    font-size: 18px;
+    transition: 0.5s;
+
+}
+.cart .cart-items .items .delete:hover{
+    transform: scale(1.3);
+}
+.cart .cart-items .items .image-name .cart-content .quantity-control .quantity {
+   padding: 0 10px;
+}
+.cart .cart-items .items .image-name .cart-content .quantity-control button{
+    background: rgb(227, 214, 189);
+   font-size: 15px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.cart .cart-button .total-checkout p{
+    color: rgb(194, 138, 65);
+    font-size: 20px;
+    margin: 8px 0;
+    
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    
+}
+.cart .cart-button .total-checkout p span {
+   
+    padding-left: 5px;
+    color: rgb(145, 102, 21);
+    font-style: normal;
+    font-weight: bold;
+}
+.cart .cart-button .place-order button{
+    background: rgb(237, 221, 191);
+    border-radius: 2px;
+    margin-bottom: 15px;
+    font-weight: bolder;
+    cursor: pointer;
+   
+}
+.cart .cart-button .place-order {
+  display: flex;
+    justify-content: center;
+}
