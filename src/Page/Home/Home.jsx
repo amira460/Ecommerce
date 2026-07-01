@@ -63,19 +63,19 @@ function Home() {
         className="mySwiper">
         <SwiperSlide>
           <div className="swiper-content">
-            <img src="/src/Photo/photo10.webp" alt="" />
+            <img src="/Photo/photo10.webp" alt="" />
           </div>
         </SwiperSlide>
         <SwiperSlide> <div className="swiper-content">
-          <img src="/src/Photo/photo4.jpg" alt="" />
+          <img src="/Photo/photo4.jpg" alt="" />
         </div></SwiperSlide>
           <SwiperSlide>
           <div className="swiper-content">
-            <img src="/src/Photo/photo10.webp" alt="" />
+            <img src="/Photo/photo10.webp" alt="" />
           </div>
         </SwiperSlide>
         <SwiperSlide> <div className="swiper-content">
-          <img src="/src/Photo/photo11.webp" alt="" />
+          <img src="/Photo/photo11.webp" alt="" />
         </div></SwiperSlide>
       </Swiper>
 
