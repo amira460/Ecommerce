@@ -1,18 +1,14 @@
 import "./Header.css";
 import React, { useEffect, useState } from "react";
-
 import { BiSolidDownArrow } from "react-icons/bi";
 import { Link, useLocation } from 'react-router-dom'
-
 import { AiFillHome } from 'react-icons/ai';
-
-
 
 const navlink=[
   {title:"Home ",link:"/"},
- 
 
 ]
+
 function Navbar() {
  const location=useLocation()
  const [categories , setcategories]=useState([])
@@ -26,16 +22,12 @@ useEffect(()=>{
   .then(response => response.json())
   .then(data => setcategories(data) )
 },[])
-
-
-
-
   return (
   
     <div className="nav">
       <div className="container">
         <div className="navbar-page">
-          <div className="nav-category">
+          <div className="nav-category"> 
             <div className="category-button" onClick={()=> setopencategory(!opencategory)}>
               <p>Categories</p>
               <BiSolidDownArrow />
@@ -50,9 +42,7 @@ useEffect(()=>{
                 )
 
                   }
-                  
             </div>
-          
             </div>
             <div className="nav-link">
                <Link to="/" >  <AiFillHome /> </Link>
@@ -62,12 +52,6 @@ useEffect(()=>{
 
           </div>
         </div>
-          {/* <div className="nav-icon">
-             
-             
-              <Link to="/" >  <BsPersonFillAdd/> </Link>
-
-            </div> */}
       </div>
     </div>
   );

@@ -1,15 +1,10 @@
 import Product from "../Product/Product";
 import "./Productslide.css";
-
 import { Swiper, SwiperSlide } from 'swiper/react';
-
-
 import 'swiper/css';
 import 'swiper/css/navigation';
-
-
-
 import { Autoplay, Pagination, Navigation } from 'swiper/modules';
+
 
 
 function ProductSlide({ data , title}) {

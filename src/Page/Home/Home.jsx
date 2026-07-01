@@ -1,6 +1,5 @@
 import { Swiper, SwiperSlide } from 'swiper/react';
 import ProductSlide from '../../component/ProductSlide/ProductSlide';
-
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
@@ -9,6 +8,8 @@ import { PropagateLoader } from 'react-spinners'
 import { Autoplay, Pagination, Navigation } from 'swiper/modules';
 import { useEffect, useState } from 'react';
 import ScrollBtn from '../../component/ScrollBtn/ScrollBtn';
+
+
 const categories = [
   "womens-dresses",
   "womens-bags",
@@ -68,6 +69,11 @@ function Home() {
         <SwiperSlide> <div className="swiper-content">
           <img src="/src/Photo/photo4.jpg" alt="" />
         </div></SwiperSlide>
+          <SwiperSlide>
+          <div className="swiper-content">
+            <img src="/src/Photo/photo10.webp" alt="" />
+          </div>
+        </SwiperSlide>
         <SwiperSlide> <div className="swiper-content">
           <img src="/src/Photo/photo11.webp" alt="" />
         </div></SwiperSlide>

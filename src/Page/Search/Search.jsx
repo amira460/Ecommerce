@@ -5,7 +5,7 @@ import { PropagateLoader } from 'react-spinners'
 
 function Search() {
 
-
+   
     const query = new URLSearchParams(useLocation().search).get("query")
 
     const [loading, setloading] = useState(true)

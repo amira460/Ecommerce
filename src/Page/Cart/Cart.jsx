@@ -6,7 +6,7 @@ import "./Cart.css"
 
 function Cart() {
 const {cartitems ,increaseItem ,decreaseItem,deleteItem} = useContext(CartContext)
-console.log(cartitems);
+
 const totalprice = cartitems.reduce((currentprice , item) => currentprice + (item.price || item.product.price)* (item.quantity || item.product.quantity) , 0)
 
 

@@ -1,14 +1,12 @@
 import React, {  useEffect, useState } from 'react'
 import {   useParams } from 'react-router-dom'
-
 import './ProductDetails.css'
-
- import ProductSlide from '../../component/ProductSlide/ProductSlide'
-
-
+import ProductSlide from '../../component/ProductSlide/ProductSlide'
 import ProductContent from './ProductContent'
 import ProductImg from './ProductImg'
 import { PropagateLoader } from 'react-spinners'
+
+
 function ProductDetails() {
   
   const { id } = useParams()
@@ -41,11 +39,6 @@ useEffect(()=>{
  .catch((error)=> console.error(error))
 .finally(()=>setloadingProduct(false))
 },[product?.category])
-
-
-  // console.log(product);
-  // console.log(relatedProduct);
-  // console.log(loadingdProduct);
   if (loading) return  <div style={{display:'flex', alignItems:'center', justifyContent:'center' ,height:'100vh' , width:'100vw' }}><PropagateLoader color="burlywood" /></div>
   if (!product) return <p>product not found </p>
   return (

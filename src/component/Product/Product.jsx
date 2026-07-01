@@ -11,7 +11,7 @@ import toast from 'react-hot-toast';
 function Product({item}) {
   const navigate = useNavigate ()
   const {cartitems , addtocart ,favitem , addtofav,removeitem} = useContext(CartContext)
-  console.log(cartitems);
+ 
    const InCart =  cartitems.some(i => i.id=== item.id )
    const AddToCartBar = ()=>{
     addtocart(item)

@@ -3,9 +3,9 @@ import { useParams } from 'react-router-dom'
 import Product from '../../component/Product/Product';
 import './Category.css'
 import { PropagateLoader } from 'react-spinners'
+
 function Category() {
     const {category }= useParams()
-    console.log(category);
     const [categoryproduct,setcategoryproduct]=useState({})
     const [loading, setloading] = useState(true)
     useEffect(()=>{
@@ -18,8 +18,7 @@ function Category() {
         console.error( error))
       .finally(()=>setloading(false))
     },[category])
-    console.log(categoryproduct);
-    
+
   return (
    <div className="category">
     <div className="container">
@@ -32,7 +31,8 @@ function Category() {
         </div>
         <div className="category-product">
             {loading ? (
-        <div style={{display:'flex', alignItems:'center', justifyContent:'center' ,height:'100vh' , width:'100vw' }}><PropagateLoader color="burlywood" /></div>
+        <div style={{display:'flex', alignItems:'center', justifyContent:'center' ,height:'100vh' , width:'100vw' }}>
+          <PropagateLoader color="burlywood" /></div>
       ) : (
             categoryproduct.products.map((item,index)=>(
                <Product item={item} key={index} />

@@ -8,7 +8,7 @@ import { FaShoppingCart } from 'react-icons/fa'
 
 
 function ProductContent(product) {
-  const { cartitems,addtocart , removeitem , favitem ,addtofav}  = useContext(CartContext)
+  const { cartitems ,addtocart , removeitem , favitem ,addtofav}  = useContext(CartContext)
 const InCart =  cartitems.some(i => i.id=== product.id )
 const navigate = useNavigate ()
  console.log(product);
